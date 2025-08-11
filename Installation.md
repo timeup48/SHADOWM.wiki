@@ -1,16 +1,16 @@
-# CVEHACK Installation Guide
+# SHADOWM Installation Guide
 
 ## Quick Start
 
 ```bash
-# 1. Clone or download CVEHACK
+# 1. Clone or download SHADOWM
 cd /path/to/cvehack
 
 # 2. Run the demo to verify everything works
 chmod +x demo.sh
 ./demo.sh
 
-# 3. Start CVEHACK
+# 3. Start SHADOWM
 ./pentest.sh
 ```
 
@@ -118,7 +118,7 @@ Expected output should show:
 
 ## First Run
 
-1. **Start CVEHACK:**
+1. **Start SHADOWM:**
    ```bash
    ./pentest.sh
    ```
